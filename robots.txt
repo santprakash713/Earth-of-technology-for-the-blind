@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santprakash713.github.io/Earth-of-technology-for-the-blind/sitemap.xml
